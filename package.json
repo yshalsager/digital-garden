@@ -92,7 +92,7 @@
     "esbuild-sass-plugin": "^3.7.0",
     "github-slugger": "^2.0.0",
     "globby": "^16.2.4",
-    "hast-util-from-html": "^2.0.0",
+    "hast-util-from-html": "^2.1.0",
     "hast-util-to-jsx-runtime": "^2.3.6",
     "isomorphic-git": "^1.44.3",
     "lightningcss": "^1.33.0",
